@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "eg.medad.app",
+        "sha256_cert_fingerprints": ["C1:23:98:77:B2:16:0E:B3:AA:4D:DE:CF:9B:FE:BB:8D:9E:4A:1D:4C:A2:63:35:15:1B:86:70:8D:5C:E8:35:B9"]
+      }
+    }]
